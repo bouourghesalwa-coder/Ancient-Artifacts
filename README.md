@@ -1,0 +1,2 @@
+ARCHAEO est une application web qui permet de découvrir des objets et des œuvres anciennes de différentes civilisations. Le but de ce projet est de rendre la découverte de l'histoire et de l'archéologie plus simple et plus intéressante.
+L'utilisateur peut explorer différentes pièces historiques, consulter leurs informations comme le nom, la civilisation, la date et la description, et découvrir leur importance dans l'histoire.
